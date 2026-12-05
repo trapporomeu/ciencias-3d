@@ -1,0 +1,349 @@
+/**
+ * Catálogo de Ciências 3D: submatérias e projetos, na ordem da lista geral (1 a 119).
+ * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
+ * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
+ */
+import type { MateriaCatalogo } from './tipos-catalogo';
+
+export const MATERIA: MateriaCatalogo = {
+  "id": "ciencias",
+  "nome": "Ciências",
+  "chamada": [
+    "Da célula ao Universo, ",
+    "para girar e abrir",
+    "."
+  ],
+  "frase": "Biologia, corpo humano, Terra e Universo, Física e Química em cenas 3D que o aluno gira, abre em corte e anima.",
+  "submaterias": [
+    {
+      "slug": "celula-e-microscopia",
+      "nome": "Célula e microscopia",
+      "descricao": "A célula por dentro: organelas, membrana, divisão celular, DNA e microrganismos.",
+      "projetos": [
+        {
+          "numero": 1,
+          "slug": "celula-animal-e-vegetal",
+          "titulo": "Célula animal × vegetal",
+          "descricao": "Abra a célula em corte e clique em cada organela para ver a função animada."
+        },
+        {
+          "numero": 2,
+          "slug": "membrana-plasmatica",
+          "titulo": "Membrana plasmática",
+          "descricao": "Transporte passivo e ativo, bomba de sódio-potássio, endocitose e exocitose."
+        },
+        {
+          "numero": 3,
+          "slug": "divisao-celular",
+          "titulo": "Divisão celular",
+          "descricao": "Mitose e meiose fase a fase, com linha do tempo arrastável."
+        },
+        {
+          "numero": 4,
+          "slug": "do-dna-a-proteina",
+          "titulo": "Do DNA à proteína",
+          "descricao": "Dupla hélice que gira e desenrola; transcrição e tradução no ribossomo."
+        },
+        {
+          "numero": 5,
+          "slug": "bacteria-virus-fungo-protozoario",
+          "titulo": "Bactéria, vírus, fungo e protozoário",
+          "descricao": "Compare as estruturas e veja um vírus invadindo uma célula."
+        },
+        {
+          "numero": 6,
+          "slug": "microscopio-virtual",
+          "titulo": "Microscópio virtual",
+          "descricao": "Lâminas de cebola, sangue e folha, com foco e zoom."
+        }
+      ]
+    },
+    {
+      "slug": "corpo-humano",
+      "nome": "Corpo humano",
+      "descricao": "Os sistemas do corpo humano, masculino e feminino, em camadas que se ligam e desligam.",
+      "projetos": [
+        {
+          "numero": 7,
+          "slug": "corpo-humano-sistemas",
+          "titulo": "Corpo humano: todos os sistemas",
+          "descricao": "Corpo masculino e feminino com camadas: ósseo, muscular, nervoso, circulatório e mais."
+        },
+        {
+          "numero": 8,
+          "slug": "coracao",
+          "titulo": "Coração batendo",
+          "descricao": "Câmaras, válvulas e o caminho do sangue."
+        },
+        {
+          "numero": 9,
+          "slug": "viagem-do-alimento",
+          "titulo": "Viagem do alimento",
+          "descricao": "Da boca ao intestino, com as enzimas agindo."
+        },
+        {
+          "numero": 10,
+          "slug": "pulmao-e-hematose",
+          "titulo": "Pulmão e hematose",
+          "descricao": "Respiração animada e alvéolos ampliados."
+        },
+        {
+          "numero": 11,
+          "slug": "neuronio-e-sinapse",
+          "titulo": "Neurônio e sinapse",
+          "descricao": "Impulso nervoso e neurotransmissores."
+        },
+        {
+          "numero": 12,
+          "slug": "olho-e-ouvido",
+          "titulo": "Olho e ouvido",
+          "descricao": "Visão e audição, com simulação de miopia e hipermetropia."
+        },
+        {
+          "numero": 13,
+          "slug": "sistema-imunologico",
+          "titulo": "Sistema imunológico",
+          "descricao": "Defesa contra patógenos e como a vacina funciona."
+        },
+        {
+          "numero": 14,
+          "slug": "desenvolvimento-embrionario",
+          "titulo": "Desenvolvimento embrionário",
+          "descricao": "Da fecundação ao feto, semana a semana."
+        },
+        {
+          "numero": 15,
+          "slug": "dentes-e-higiene-bucal",
+          "titulo": "Dentes e higiene bucal",
+          "descricao": "Tipos de dente e como a cárie se forma."
+        }
+      ]
+    },
+    {
+      "slug": "seres-vivos-e-ambiente",
+      "nome": "Seres vivos e ambiente",
+      "descricao": "Plantas, ciclos de vida, ecossistemas, biomas brasileiros, evolução e genética.",
+      "projetos": [
+        {
+          "numero": 16,
+          "slug": "planta-por-dentro",
+          "titulo": "Planta por dentro",
+          "descricao": "Raiz, caule, folha e flor, com fotossíntese animada."
+        },
+        {
+          "numero": 17,
+          "slug": "ciclos-de-vida",
+          "titulo": "Ciclos de vida",
+          "descricao": "Borboleta, sapo e semente germinando."
+        },
+        {
+          "numero": 18,
+          "slug": "cadeia-e-teia-alimentar",
+          "titulo": "Cadeia e teia alimentar",
+          "descricao": "Remova uma espécie e veja o efeito no ecossistema."
+        },
+        {
+          "numero": 19,
+          "slug": "biomas-brasileiros",
+          "titulo": "Biomas brasileiros",
+          "descricao": "Passeio 3D com fauna e flora clicáveis."
+        },
+        {
+          "numero": 20,
+          "slug": "classificacao-dos-seres-vivos",
+          "titulo": "Classificação dos seres vivos",
+          "descricao": "Árvore filogenética navegável."
+        },
+        {
+          "numero": 21,
+          "slug": "evolucao",
+          "titulo": "Evolução",
+          "descricao": "Seleção natural simulada e evolução dos hominídeos."
+        },
+        {
+          "numero": 22,
+          "slug": "genetica",
+          "titulo": "Genética",
+          "descricao": "Cruzamentos de Mendel e gerador de heredograma."
+        },
+        {
+          "numero": 23,
+          "slug": "ciclos-biogeoquimicos",
+          "titulo": "Ciclos biogeoquímicos",
+          "descricao": "Água, carbono e nitrogênio."
+        }
+      ]
+    },
+    {
+      "slug": "terra-e-universo",
+      "nome": "Terra e Universo",
+      "descricao": "Sistema Solar, fases da Lua, estações do ano, sombras e a vida das estrelas.",
+      "projetos": [
+        {
+          "numero": 24,
+          "slug": "sistema-solar",
+          "titulo": "Sistema Solar",
+          "descricao": "Escala ajustável, órbitas e rotação."
+        },
+        {
+          "numero": 25,
+          "slug": "fases-da-lua-e-eclipses",
+          "titulo": "Fases da Lua e eclipses",
+          "descricao": "Mova Sol, Terra e Lua e veja o resultado."
+        },
+        {
+          "numero": 26,
+          "slug": "estacoes-do-ano",
+          "titulo": "Estações do ano",
+          "descricao": "Inclinação do eixo e incidência da luz solar."
+        },
+        {
+          "numero": 27,
+          "slug": "dia-noite-e-sombra",
+          "titulo": "Dia, noite e sombra",
+          "descricao": "Movimento aparente do Sol e as sombras ao longo do dia."
+        },
+        {
+          "numero": 28,
+          "slug": "ciclo-de-vida-das-estrelas",
+          "titulo": "Ciclo de vida das estrelas",
+          "descricao": "Da nebulosa ao buraco negro."
+        }
+      ]
+    },
+    {
+      "slug": "fisica",
+      "nome": "Física",
+      "descricao": "Movimento, forças, energia, ondas, luz, eletricidade, magnetismo e calor em simulações.",
+      "projetos": [
+        {
+          "numero": 29,
+          "slug": "movimento",
+          "titulo": "Movimento",
+          "descricao": "MRU, MRUV e lançamento oblíquo com parâmetros ajustáveis."
+        },
+        {
+          "numero": 30,
+          "slug": "leis-de-newton",
+          "titulo": "Leis de Newton",
+          "descricao": "Plano inclinado, atrito e vetores de força em 3D."
+        },
+        {
+          "numero": 31,
+          "slug": "energia-montanha-russa",
+          "titulo": "Energia na montanha-russa",
+          "descricao": "Energia cinética e potencial em tempo real."
+        },
+        {
+          "numero": 32,
+          "slug": "maquinas-simples",
+          "titulo": "Máquinas simples",
+          "descricao": "Alavanca, roldana e engrenagem."
+        },
+        {
+          "numero": 33,
+          "slug": "ondas-e-som",
+          "titulo": "Ondas e som",
+          "descricao": "Frequência, amplitude e efeito Doppler."
+        },
+        {
+          "numero": 34,
+          "slug": "optica",
+          "titulo": "Óptica",
+          "descricao": "Espelhos, lentes, refração, prisma e arco-íris."
+        },
+        {
+          "numero": 35,
+          "slug": "circuitos-eletricos",
+          "titulo": "Circuitos elétricos",
+          "descricao": "Monte o circuito e veja os elétrons em movimento."
+        },
+        {
+          "numero": 36,
+          "slug": "magnetismo",
+          "titulo": "Magnetismo",
+          "descricao": "Ímãs, bússola, motor e gerador."
+        },
+        {
+          "numero": 37,
+          "slug": "usinas-de-energia",
+          "titulo": "Usinas de energia por dentro",
+          "descricao": "Hidrelétrica, eólica, solar e nuclear."
+        },
+        {
+          "numero": 38,
+          "slug": "termodinamica",
+          "titulo": "Termodinâmica",
+          "descricao": "Motor a combustão em corte, geladeira e dilatação."
+        },
+        {
+          "numero": 39,
+          "slug": "gravitacao",
+          "titulo": "Gravitação",
+          "descricao": "Órbitas de satélites e as Leis de Kepler."
+        },
+        {
+          "numero": 40,
+          "slug": "pressao-e-empuxo",
+          "titulo": "Pressão e empuxo",
+          "descricao": "Objetos que boiam ou afundam e prensa hidráulica."
+        }
+      ]
+    },
+    {
+      "slug": "quimica",
+      "nome": "Química",
+      "descricao": "Átomos, moléculas, tabela periódica, reações e laboratório virtual.",
+      "projetos": [
+        {
+          "numero": 41,
+          "slug": "estados-da-materia",
+          "titulo": "Estados da matéria",
+          "descricao": "Moléculas se agitando conforme a temperatura muda."
+        },
+        {
+          "numero": 42,
+          "slug": "modelos-atomicos",
+          "titulo": "Modelos atômicos",
+          "descricao": "De Dalton ao modelo quântico."
+        },
+        {
+          "numero": 43,
+          "slug": "tabela-periodica",
+          "titulo": "Tabela periódica 3D",
+          "descricao": "Átomo, usos no cotidiano e propriedades de cada elemento."
+        },
+        {
+          "numero": 44,
+          "slug": "ligacoes-quimicas-e-geometria-molecular",
+          "titulo": "Ligações e geometria molecular",
+          "descricao": "Monte moléculas e gire em 3D."
+        },
+        {
+          "numero": 45,
+          "slug": "reacoes-quimicas",
+          "titulo": "Reações químicas",
+          "descricao": "Balanceamento visual com átomos se rearranjando."
+        },
+        {
+          "numero": 46,
+          "slug": "laboratorio-virtual",
+          "titulo": "Laboratório virtual",
+          "descricao": "Misturas, separação, titulação e pH."
+        },
+        {
+          "numero": 47,
+          "slug": "quimica-organica",
+          "titulo": "Química orgânica",
+          "descricao": "Cadeias carbônicas e isômeros que se podem girar."
+        },
+        {
+          "numero": 48,
+          "slug": "eletroquimica",
+          "titulo": "Eletroquímica",
+          "descricao": "Pilha de Daniell e eletrólise animadas."
+        }
+      ]
+    }
+  ]
+};
