@@ -158,7 +158,7 @@ function enquadrar(suave = true): void {
   const { camera } = palco;
   const vfov = (camera.fov * Math.PI) / 180;
   const hfov = 2 * Math.atan(Math.tan(vfov / 2) * camera.aspect);
-  const dist = Math.max(4.6 / 2 / Math.tan(vfov / 2), largura / 2 / Math.tan(hfov / 2)) * (emPe ? 1.02 : visiveis.length === 1 ? 1.28 : 1.12) * (capa ? 0.96 : 1);
+  const dist = Math.max(4.6 / 2 / Math.tan(vfov / 2), largura / 2 / Math.tan(hfov / 2)) * (emPe ? 1.02 : visiveis.length === 1 ? 1.28 : 1.12) * (capa ? 1.08 : 1);
   const d = { x: 0.55, y: 0.42, z: 0.72 };
   void palco.controles.setLookAt(alvoX + dist * d.x, dist * d.y, dist * d.z, alvoX, -0.1, 0, suave && !movimentoReduzido());
 }
