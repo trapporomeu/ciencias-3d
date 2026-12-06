@@ -1,4 +1,3 @@
-/** Fontes de Ciências 3D (só as que esta matéria usa; ficam guardadas para uso offline). */
-import '@fontsource-variable/atkinson-hyperlegible-next';
-import '@fontsource-variable/atkinson-hyperlegible-mono';
+/** Fontes de Ciências 3D: Figtree no texto e Bricolage Grotesque nos títulos (guardadas para uso offline). */
+import '@fontsource-variable/figtree';
 import '@fontsource-variable/bricolage-grotesque';
