@@ -24,7 +24,7 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 1,
           "slug": "celula-animal-e-vegetal",
           "titulo": "Célula animal × vegetal",
-          "descricao": "Abra a célula em corte e clique em cada organela para ver a função animada."
+          "descricao": "Compare as duas células em corte e toque em cada parte para ver o que ela faz."
         },
         {
           "numero": 2,
