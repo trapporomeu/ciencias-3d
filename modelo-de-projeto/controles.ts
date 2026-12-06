@@ -1,15 +1,12 @@
 /**
- * Interface do projeto em volta do palco 3D:
- * - botões da barra (recomeçar, tema, tela cheia);
- * - a bancada: o painel com os controles que a pessoa mexe;
- * - a ficha que aparece quando alguém toca numa peça.
- * Não há modos, nem quiz: o projeto é um lugar para mexer e ver o que acontece.
+ * Controles opcionais do projeto (deslizante, liga/desliga, escolha e botão de
+ * ação). Ficam na lista lateral, embaixo das partes, numa seção "Controles"
+ * que só aparece quando o projeto cria algum grupo. Projeto sem controles:
+ * é só não usar.
  */
-import { mudar, temaEscuro } from './preferencias';
-import type { InfoPeca, Palco } from './palco';
-
 const icones = import.meta.glob<string>('./icones/*.png', { eager: true, query: '?url', import: 'default' });
 
+/** Ícone Puffy Filled da pasta icones/ (pinta com a cor do texto). */
 export function icone(nome: string): HTMLSpanElement {
   const el = document.createElement('span');
   el.className = 'icone';
@@ -18,76 +15,16 @@ export function icone(nome: string): HTMLSpanElement {
   return el;
 }
 
-function botaoIcone(nomeIcone: string, rotulo: string, acao: () => void): HTMLButtonElement {
-  const b = document.createElement('button');
-  b.type = 'button';
-  b.className = 'botao-icone';
-  b.title = rotulo;
-  b.setAttribute('aria-label', rotulo);
-  b.append(icone(nomeIcone));
-  b.addEventListener('click', acao);
-  return b;
-}
-
-/** Monta os botões da barra do topo e a ficha das peças. */
-export function montarInterface(palco: Palco, opcoes: { aoRecomecar: () => void }): void {
-  const acoes = document.querySelector<HTMLElement>('.barra-acoes')!;
-
-  const recomecar = botaoIcone('reiniciar', 'Recomeçar', () => {
-    palco.selecionar(null);
-    opcoes.aoRecomecar();
-    palco.enquadrar();
-  });
-  const tema = botaoIcone(temaEscuro() ? 'sol' : 'lua', '', () => mudar({ tema: temaEscuro() ? 'claro' : 'escuro' }));
-  const cheia = botaoIcone('tela-cheia', 'Tela cheia', () => {
-    if (document.fullscreenElement) void document.exitFullscreen();
-    else void document.documentElement.requestFullscreen?.();
-  });
-  const atualizar = (): void => {
-    tema.replaceChildren(icone(temaEscuro() ? 'sol' : 'lua'));
-    const r = temaEscuro() ? 'Usar tema claro' : 'Usar tema escuro';
-    tema.title = r;
-    tema.setAttribute('aria-label', r);
-  };
-  new MutationObserver(atualizar).observe(document.documentElement, { attributes: true, attributeFilter: ['data-tema'] });
-  atualizar();
-  acoes.append(recomecar, tema, cheia);
-
-  // Bancada recolhível no celular.
-  const bancada = document.querySelector<HTMLElement>('.bancada')!;
-  const alternar = document.querySelector<HTMLButtonElement>('.bancada-alternar');
-  alternar?.addEventListener('click', () => {
-    const aberta = bancada.classList.toggle('aberta');
-    alternar.setAttribute('aria-expanded', String(aberta));
-  });
-
-  // Ficha da peça tocada.
-  const ficha = document.querySelector<HTMLElement>('.ficha')!;
-  const fichaNome = ficha.querySelector('h2')!;
-  const fichaTexto = ficha.querySelector('p')!;
-  ficha.querySelector('button')?.addEventListener('click', () => palco.selecionar(null));
-  palco.aoSelecionar((info: InfoPeca | null) => {
-    ficha.hidden = !info;
-    if (!info) return;
-    fichaNome.textContent = info.nome;
-    fichaTexto.textContent = info.texto ?? '';
-    fichaTexto.hidden = !info.texto;
-  });
-  addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') palco.selecionar(null);
-  });
-}
-
-// ---------- Controles da bancada ----------
-
-/** Um grupo de controles com título, dentro da bancada. */
+/** Um grupo de controles com título, na seção "Controles" da lista lateral. */
 export function grupo(titulo: string, ...controles: HTMLElement[]): HTMLElement {
   const sec = document.createElement('section');
   sec.className = 'grupo';
   const h = document.createElement('h3');
   h.textContent = titulo;
   sec.append(h, ...controles);
-  document.querySelector('.bancada-controles')!.append(sec);
+  const lugar = document.querySelector<HTMLElement>('.controles')!;
+  lugar.hidden = false;
+  lugar.append(sec);
   return sec;
 }
 
