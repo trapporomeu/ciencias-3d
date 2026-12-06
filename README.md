@@ -6,8 +6,8 @@ Projetos 3D interativos para professores e alunos, do 1º ano do fundamental ao 
 
 ## Endereços
 
-- `/`: página inicial, com a vitrine 3D e os projetos em abas, uma por submatéria (`/#<submatéria>` abre a aba)
-- `/<submatéria>/`: os projetos de uma submatéria
+- `/`: página inicial, o índice: cada submatéria com os botões dos projetos dela (`/#<submatéria>` vai direto para a submatéria)
+- `/<submatéria>/`: só redireciona para `/#<submatéria>`
 - `/<submatéria>/<projeto>/`: o projeto 3D, independente (um site completo dentro da pasta)
 
 - `/celula-e-microscopia/` · **Célula e microscopia** (6): `celula-animal-e-vegetal`, `membrana-plasmatica`, `divisao-celular`, `do-dna-a-proteina`, `bacteria-virus-fungo-protozoario`, `microscopio-virtual`
@@ -54,4 +54,4 @@ npm run novo -- <submatéria>/<projeto>
 
 ## Créditos
 
-Ícones Puffy Filled por [Icons8](https://icons8.com). Páginas de navegação em React (MIT) com componentes do [Astryx](https://github.com/meta/astryx) (Meta, MIT), usando as cores e fontes da matéria. 3D com Three.js (MIT), câmera com camera-controls (MIT). Fontes Figtree e Bricolage Grotesque (SIL OFL).
+Ícones Puffy Filled por [Icons8](https://icons8.com). Página inicial em React (MIT), com componentes próprios. 3D com Three.js (MIT), câmera com camera-controls (MIT). Fonte Figtree (SIL OFL).
