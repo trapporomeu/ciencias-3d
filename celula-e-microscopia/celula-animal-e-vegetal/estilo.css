@@ -5,6 +5,8 @@
    sobe de baixo) e as ferramentas flutuando embaixo. Cores em tema.css.
    ========================================================================== */
 
+/* Fonte Figtree guardada no projeto (funciona offline). */
+@import '@fontsource-variable/figtree';
 @import './tema.css';
 
 :root {
@@ -298,6 +300,21 @@ button { cursor: pointer; user-select: none; -webkit-user-select: none; }
   border-radius: 50%;
   background: var(--cor-parte);
 }
+.botao {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  height: 2.75rem;
+  padding: 0 1.2rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--botao);
+  font-weight: 600;
+  transition: background var(--duracao), transform var(--duracao);
+}
+.botao:hover { background: var(--botao-hover); }
+.botao:active { transform: scale(0.98); }
 .ficha .botao { justify-self: start; margin-top: 0.4rem; height: 2.5rem; font-size: 0.9rem; }
 .ficha .botao[aria-pressed='true'] { background: var(--texto); color: var(--fundo); }
 

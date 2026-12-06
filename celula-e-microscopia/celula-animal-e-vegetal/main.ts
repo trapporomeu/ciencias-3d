@@ -11,8 +11,7 @@
  * abre e fecha o corte e toca em cada parte para ver o que ela faz. A lista de
  * partes mostra o que existe em cada célula e deixa esconder qualquer uma.
  */
-import './fontes';
-import './estilo.css';
+// O estilo (com a fonte) vem pelo <link> do index.html, para a página não abrir sem estilo.
 import { celulaAnimal, celulaVegetal, type Celula } from './celula';
 import { criarPalco } from './palco';
 import { ONDE_TEXTO, PARTES, parte } from './partes';

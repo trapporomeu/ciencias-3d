@@ -8,6 +8,16 @@
     <meta name="theme-color" content="#121514" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href="./icone.svg" type="image/svg+xml" />
     <title>Célula animal × vegetal · Ciências 3D</title>
+    <!-- Tema antes do primeiro quadro, para não abrir claro e virar escuro. -->
+    <script>
+      try {
+        var p = JSON.parse(localStorage.getItem('sites3d:preferencias') || '{}');
+        var escuro = p.tema === 'escuro' || (p.tema !== 'claro' && matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.tema = escuro ? 'escuro' : 'claro';
+      } catch (e) {}
+    </script>
+    <!-- O estilo vem no <head>, não pelo JS: a página já abre arrumada. -->
+    <link rel="stylesheet" href="./estilo.css" />
   </head>
   <body>
     <div class="projeto">
