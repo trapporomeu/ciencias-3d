@@ -1,5 +1,5 @@
 /**
- * Catálogo de Ciências 3D: submatérias e projetos, na ordem da lista geral (1 a 169; do 120 em diante, os temas acrescentados depois).
+ * Catálogo de Ciências 3D: submatérias e projetos, na ordem da lista geral (1 a 232; do 120 em diante, os temas acrescentados depois; "medio": ensino médio).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -55,6 +55,27 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "microscopio-virtual",
           "titulo": "Microscópio virtual",
           "descricao": "Lâminas de cebola, sangue e folha, com foco e zoom."
+        },
+        {
+          "numero": 174,
+          "slug": "tecidos-do-corpo",
+          "titulo": "Tecidos do corpo",
+          "descricao": "Epitelial, conjuntivo, muscular e nervoso ao microscópio.",
+          "medio": true
+        },
+        {
+          "numero": 175,
+          "slug": "proteinas-e-enzimas",
+          "titulo": "Proteínas e enzimas",
+          "descricao": "A forma da proteína e a enzima que encaixa como chave.",
+          "medio": true
+        },
+        {
+          "numero": 176,
+          "slug": "biotecnologia",
+          "titulo": "Biotecnologia",
+          "descricao": "DNA recombinante, transgênicos, clonagem e edição de genes.",
+          "medio": true
         }
       ]
     },
@@ -134,6 +155,18 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "puberdade-e-reproducao",
           "titulo": "Puberdade e sistema reprodutor",
           "descricao": "As mudanças do corpo na adolescência e os órgãos da reprodução."
+        },
+        {
+          "numero": 170,
+          "slug": "alimentacao-e-nutricao",
+          "titulo": "Alimentação e nutrição",
+          "descricao": "Grupos de alimentos, nutrientes e um prato equilibrado."
+        },
+        {
+          "numero": 171,
+          "slug": "sistema-endocrino",
+          "titulo": "Hormônios e sistema endócrino",
+          "descricao": "As glândulas e os recados que elas mandam pelo sangue."
         }
       ]
     },
@@ -213,6 +246,39 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "vertebrados",
           "titulo": "Animais vertebrados",
           "descricao": "Peixes, anfíbios, répteis, aves e mamíferos lado a lado."
+        },
+        {
+          "numero": 172,
+          "slug": "fosseis",
+          "titulo": "Fósseis e a idade da Terra",
+          "descricao": "Como um ser vivo vira pedra e o que as camadas de rocha contam."
+        },
+        {
+          "numero": 173,
+          "slug": "relacoes-ecologicas",
+          "titulo": "Relações ecológicas",
+          "descricao": "Predação, parasitismo, mutualismo, competição e outras."
+        },
+        {
+          "numero": 177,
+          "slug": "grupos-de-plantas",
+          "titulo": "Grupos de plantas",
+          "descricao": "Musgos, samambaias, pinheiros e plantas com flor.",
+          "medio": true
+        },
+        {
+          "numero": 178,
+          "slug": "origem-da-vida",
+          "titulo": "Origem da vida",
+          "descricao": "As hipóteses sobre como surgiram os primeiros seres vivos.",
+          "medio": true
+        },
+        {
+          "numero": 179,
+          "slug": "sucessao-ecologica",
+          "titulo": "Sucessão ecológica",
+          "descricao": "Da rocha nua à floresta, passo a passo.",
+          "medio": true
         }
       ]
     },
@@ -359,6 +425,41 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "energia-em-casa",
           "titulo": "Energia elétrica em casa",
           "descricao": "Do poste à tomada: consumo, conta de luz e segurança."
+        },
+        {
+          "numero": 180,
+          "slug": "lancamento-obliquo",
+          "titulo": "Lançamento oblíquo",
+          "descricao": "A trajetória em parábola de uma bola chutada.",
+          "medio": true
+        },
+        {
+          "numero": 181,
+          "slug": "pendulo-e-mhs",
+          "titulo": "Pêndulo e movimento harmônico",
+          "descricao": "Período, amplitude e o vaivém que se repete.",
+          "medio": true
+        },
+        {
+          "numero": 182,
+          "slug": "eletrostatica",
+          "titulo": "Eletrostática e campo elétrico",
+          "descricao": "Cargas, atração, repulsão e linhas de campo.",
+          "medio": true
+        },
+        {
+          "numero": 183,
+          "slug": "motor-e-gerador",
+          "titulo": "Indução: motor e gerador",
+          "descricao": "Ímã e bobina transformando movimento em eletricidade.",
+          "medio": true
+        },
+        {
+          "numero": 184,
+          "slug": "fisica-moderna",
+          "titulo": "Física moderna",
+          "descricao": "Efeito fotoelétrico, fótons e o átomo de Bohr.",
+          "medio": true
         }
       ]
     },
@@ -426,6 +527,48 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "acidos-bases-e-ph",
           "titulo": "Ácidos, bases e pH",
           "descricao": "A escala de pH com coisas da cozinha e do banheiro."
+        },
+        {
+          "numero": 185,
+          "slug": "radioatividade",
+          "titulo": "Radioatividade e energia nuclear",
+          "descricao": "Decaimento, meia-vida, fissão e fusão.",
+          "medio": true
+        },
+        {
+          "numero": 186,
+          "slug": "solucoes-e-concentracao",
+          "titulo": "Soluções e concentração",
+          "descricao": "Soluto, solvente, diluição e saturação.",
+          "medio": true
+        },
+        {
+          "numero": 187,
+          "slug": "cinetica-quimica",
+          "titulo": "Cinética química",
+          "descricao": "O que deixa uma reação mais rápida ou mais lenta.",
+          "medio": true
+        },
+        {
+          "numero": 188,
+          "slug": "equilibrio-quimico",
+          "titulo": "Equilíbrio químico",
+          "descricao": "Reações que vão e voltam ao mesmo tempo.",
+          "medio": true
+        },
+        {
+          "numero": 189,
+          "slug": "isomeria",
+          "titulo": "Isomeria",
+          "descricao": "Moléculas com a mesma fórmula e formas diferentes.",
+          "medio": true
+        },
+        {
+          "numero": 190,
+          "slug": "polimeros",
+          "titulo": "Polímeros e plásticos",
+          "descricao": "Monômeros em corrente: plásticos, borracha e DNA.",
+          "medio": true
         }
       ]
     }
