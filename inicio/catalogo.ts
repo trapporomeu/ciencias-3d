@@ -1,5 +1,5 @@
 /**
- * Catálogo de Ciências 3D: submatérias e projetos, na ordem da lista geral (1 a 232; do 120 em diante, os temas acrescentados depois; "medio": ensino médio).
+ * Catálogo de Ciências 3D: submatérias e projetos, na ordem da lista geral (1 a 323; do 120 em diante, os temas acrescentados depois).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -60,22 +60,19 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 174,
           "slug": "tecidos-do-corpo",
           "titulo": "Tecidos do corpo",
-          "descricao": "Epitelial, conjuntivo, muscular e nervoso ao microscópio.",
-          "medio": true
+          "descricao": "Epitelial, conjuntivo, muscular e nervoso ao microscópio."
         },
         {
           "numero": 175,
           "slug": "proteinas-e-enzimas",
           "titulo": "Proteínas e enzimas",
-          "descricao": "A forma da proteína e a enzima que encaixa como chave.",
-          "medio": true
+          "descricao": "A forma da proteína e a enzima que encaixa como chave."
         },
         {
           "numero": 176,
           "slug": "biotecnologia",
           "titulo": "Biotecnologia",
-          "descricao": "DNA recombinante, transgênicos, clonagem e edição de genes.",
-          "medio": true
+          "descricao": "DNA recombinante, transgênicos, clonagem e edição de genes."
         }
       ]
     },
@@ -167,6 +164,36 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "sistema-endocrino",
           "titulo": "Hormônios e sistema endócrino",
           "descricao": "As glândulas e os recados que elas mandam pelo sangue."
+        },
+        {
+          "numero": 233,
+          "slug": "sangue-e-circulacao",
+          "titulo": "Sangue e circulação",
+          "descricao": "Hemácias, plaquetas, vasos sanguíneos e tipos de sangue."
+        },
+        {
+          "numero": 234,
+          "slug": "encefalo-e-sistema-nervoso",
+          "titulo": "Encéfalo e sistema nervoso",
+          "descricao": "Cérebro, medula e nervos: quem comanda o corpo."
+        },
+        {
+          "numero": 235,
+          "slug": "pele-e-sentidos",
+          "titulo": "Pele, tato, olfato e paladar",
+          "descricao": "Como sentimos o calor, os cheiros e os sabores."
+        },
+        {
+          "numero": 236,
+          "slug": "saude-e-doencas",
+          "titulo": "Saúde, doenças e saneamento",
+          "descricao": "Dengue, verminoses, vacinas e água tratada."
+        },
+        {
+          "numero": 237,
+          "slug": "sexualidade-e-prevencao",
+          "titulo": "Sexualidade e prevenção",
+          "descricao": "Métodos contraceptivos e infecções sexualmente transmissíveis."
         }
       ]
     },
@@ -263,22 +290,49 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 177,
           "slug": "grupos-de-plantas",
           "titulo": "Grupos de plantas",
-          "descricao": "Musgos, samambaias, pinheiros e plantas com flor.",
-          "medio": true
+          "descricao": "Musgos, samambaias, pinheiros e plantas com flor."
         },
         {
           "numero": 178,
           "slug": "origem-da-vida",
           "titulo": "Origem da vida",
-          "descricao": "As hipóteses sobre como surgiram os primeiros seres vivos.",
-          "medio": true
+          "descricao": "As hipóteses sobre como surgiram os primeiros seres vivos."
         },
         {
           "numero": 179,
           "slug": "sucessao-ecologica",
           "titulo": "Sucessão ecológica",
-          "descricao": "Da rocha nua à floresta, passo a passo.",
-          "medio": true
+          "descricao": "Da rocha nua à floresta, passo a passo."
+        },
+        {
+          "numero": 238,
+          "slug": "germinacao",
+          "titulo": "Germinação e crescimento da planta",
+          "descricao": "Da semente ao broto: água, luz e solo."
+        },
+        {
+          "numero": 239,
+          "slug": "leis-de-mendel",
+          "titulo": "Leis de Mendel",
+          "descricao": "As ervilhas de Mendel e o quadro de cruzamentos."
+        },
+        {
+          "numero": 240,
+          "slug": "selecao-natural",
+          "titulo": "Seleção natural",
+          "descricao": "Variação, ambiente e sobrevivência ao longo das gerações."
+        },
+        {
+          "numero": 241,
+          "slug": "recife-de-coral",
+          "titulo": "Recife de coral e vida marinha",
+          "descricao": "Um ecossistema do mar e o branqueamento dos corais."
+        },
+        {
+          "numero": 242,
+          "slug": "extincao-e-conservacao",
+          "titulo": "Animais ameaçados e conservação",
+          "descricao": "Por que espécies somem e como protegê-las."
         }
       ]
     },
@@ -334,6 +388,30 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "satelites-e-foguetes",
           "titulo": "Satélites e foguetes",
           "descricao": "Como um foguete sobe e um satélite fica em órbita."
+        },
+        {
+          "numero": 243,
+          "slug": "o-sol",
+          "titulo": "O Sol por dentro",
+          "descricao": "Núcleo, manchas solares e o vento solar."
+        },
+        {
+          "numero": 244,
+          "slug": "constelacoes",
+          "titulo": "Constelações e o céu noturno",
+          "descricao": "Cruzeiro do Sul, Órion e como achar o sul pelas estrelas."
+        },
+        {
+          "numero": 245,
+          "slug": "cometas-e-asteroides",
+          "titulo": "Cometas, asteroides e meteoros",
+          "descricao": "Os corpos pequenos do Sistema Solar."
+        },
+        {
+          "numero": 246,
+          "slug": "exploracao-espacial",
+          "titulo": "Exploração espacial",
+          "descricao": "Sondas, telescópios, estação espacial e robôs em Marte."
         }
       ]
     },
@@ -430,36 +508,61 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 180,
           "slug": "lancamento-obliquo",
           "titulo": "Lançamento oblíquo",
-          "descricao": "A trajetória em parábola de uma bola chutada.",
-          "medio": true
+          "descricao": "A trajetória em parábola de uma bola chutada."
         },
         {
           "numero": 181,
           "slug": "pendulo-e-mhs",
           "titulo": "Pêndulo e movimento harmônico",
-          "descricao": "Período, amplitude e o vaivém que se repete.",
-          "medio": true
+          "descricao": "Período, amplitude e o vaivém que se repete."
         },
         {
           "numero": 182,
           "slug": "eletrostatica",
           "titulo": "Eletrostática e campo elétrico",
-          "descricao": "Cargas, atração, repulsão e linhas de campo.",
-          "medio": true
+          "descricao": "Cargas, atração, repulsão e linhas de campo."
         },
         {
           "numero": 183,
           "slug": "motor-e-gerador",
           "titulo": "Indução: motor e gerador",
-          "descricao": "Ímã e bobina transformando movimento em eletricidade.",
-          "medio": true
+          "descricao": "Ímã e bobina transformando movimento em eletricidade."
         },
         {
           "numero": 184,
           "slug": "fisica-moderna",
           "titulo": "Física moderna",
-          "descricao": "Efeito fotoelétrico, fótons e o átomo de Bohr.",
-          "medio": true
+          "descricao": "Efeito fotoelétrico, fótons e o átomo de Bohr."
+        },
+        {
+          "numero": 247,
+          "slug": "calor-e-temperatura",
+          "titulo": "Calor e temperatura",
+          "descricao": "Condução, convecção, irradiação e o equilíbrio térmico."
+        },
+        {
+          "numero": 248,
+          "slug": "cores-e-luz",
+          "titulo": "Cores, luz e arco-íris",
+          "descricao": "A luz branca que se divide e as cores que enxergamos."
+        },
+        {
+          "numero": 249,
+          "slug": "atrito-e-plano-inclinado",
+          "titulo": "Atrito e plano inclinado",
+          "descricao": "O que segura e o que faz escorregar."
+        },
+        {
+          "numero": 250,
+          "slug": "colisoes",
+          "titulo": "Colisões e quantidade de movimento",
+          "descricao": "Batidas, recuos e a conservação do movimento."
+        },
+        {
+          "numero": 251,
+          "slug": "energias-renovaveis",
+          "titulo": "Energia solar e eólica",
+          "descricao": "Painéis e turbinas transformando sol e vento em eletricidade."
         }
       ]
     },
@@ -532,43 +635,79 @@ export const MATERIA: MateriaCatalogo = {
           "numero": 185,
           "slug": "radioatividade",
           "titulo": "Radioatividade e energia nuclear",
-          "descricao": "Decaimento, meia-vida, fissão e fusão.",
-          "medio": true
+          "descricao": "Decaimento, meia-vida, fissão e fusão."
         },
         {
           "numero": 186,
           "slug": "solucoes-e-concentracao",
           "titulo": "Soluções e concentração",
-          "descricao": "Soluto, solvente, diluição e saturação.",
-          "medio": true
+          "descricao": "Soluto, solvente, diluição e saturação."
         },
         {
           "numero": 187,
           "slug": "cinetica-quimica",
           "titulo": "Cinética química",
-          "descricao": "O que deixa uma reação mais rápida ou mais lenta.",
-          "medio": true
+          "descricao": "O que deixa uma reação mais rápida ou mais lenta."
         },
         {
           "numero": 188,
           "slug": "equilibrio-quimico",
           "titulo": "Equilíbrio químico",
-          "descricao": "Reações que vão e voltam ao mesmo tempo.",
-          "medio": true
+          "descricao": "Reações que vão e voltam ao mesmo tempo."
         },
         {
           "numero": 189,
           "slug": "isomeria",
           "titulo": "Isomeria",
-          "descricao": "Moléculas com a mesma fórmula e formas diferentes.",
-          "medio": true
+          "descricao": "Moléculas com a mesma fórmula e formas diferentes."
         },
         {
           "numero": 190,
           "slug": "polimeros",
           "titulo": "Polímeros e plásticos",
-          "descricao": "Monômeros em corrente: plásticos, borracha e DNA.",
-          "medio": true
+          "descricao": "Monômeros em corrente: plásticos, borracha e DNA."
+        },
+        {
+          "numero": 252,
+          "slug": "transformacoes-fisicas-e-quimicas",
+          "titulo": "Transformações físicas e químicas",
+          "descricao": "Derreter, queimar, enferrujar: o que muda de verdade."
+        },
+        {
+          "numero": 253,
+          "slug": "densidade",
+          "titulo": "Densidade",
+          "descricao": "Por que uns objetos boiam e outros afundam."
+        },
+        {
+          "numero": 254,
+          "slug": "tratamento-de-agua",
+          "titulo": "Tratamento de água",
+          "descricao": "Da represa à torneira, passo a passo numa estação."
+        },
+        {
+          "numero": 255,
+          "slug": "combustao-e-combustiveis",
+          "titulo": "Combustão e combustíveis",
+          "descricao": "O triângulo do fogo, gasolina, etanol e gás."
+        },
+        {
+          "numero": 256,
+          "slug": "petroleo-e-refinaria",
+          "titulo": "Petróleo e refinaria",
+          "descricao": "A torre de destilação que separa o petróleo."
+        },
+        {
+          "numero": 257,
+          "slug": "gases",
+          "titulo": "Gases e suas leis",
+          "descricao": "Pressão, volume e temperatura de um gás."
+        },
+        {
+          "numero": 258,
+          "slug": "mol-e-quantidades",
+          "titulo": "Mol e quantidades",
+          "descricao": "Contar átomos aos bilhões: massa molar e mol."
         }
       ]
     }
