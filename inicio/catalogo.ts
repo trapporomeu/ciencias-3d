@@ -1,5 +1,5 @@
 /**
- * Catálogo de Ciências 3D: submatérias e projetos, na ordem da lista geral (1 a 119).
+ * Catálogo de Ciências 3D: submatérias e projetos, na ordem da lista geral (1 a 169; do 120 em diante, os temas acrescentados depois).
  * A URL de cada projeto é /<submatéria>/<projeto>/, igual às pastas.
  * Um projeto aparece como "Disponível" assim que a pasta dele ganha um index.html.
  */
@@ -116,6 +116,24 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "dentes-e-higiene-bucal",
           "titulo": "Dentes e higiene bucal",
           "descricao": "Tipos de dente e como a cárie se forma."
+        },
+        {
+          "numero": 120,
+          "slug": "ossos-e-musculos",
+          "titulo": "Ossos e músculos",
+          "descricao": "Esqueleto, articulações e como os músculos puxam os ossos."
+        },
+        {
+          "numero": 121,
+          "slug": "sistema-urinario",
+          "titulo": "Rins e sistema urinário",
+          "descricao": "Como o sangue é filtrado e a urina se forma."
+        },
+        {
+          "numero": 122,
+          "slug": "puberdade-e-reproducao",
+          "titulo": "Puberdade e sistema reprodutor",
+          "descricao": "As mudanças do corpo na adolescência e os órgãos da reprodução."
         }
       ]
     },
@@ -171,6 +189,30 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "ciclos-biogeoquimicos",
           "titulo": "Ciclos biogeoquímicos",
           "descricao": "Água, carbono e nitrogênio."
+        },
+        {
+          "numero": 123,
+          "slug": "fotossintese-e-respiracao",
+          "titulo": "Fotossíntese e respiração",
+          "descricao": "A folha que fabrica alimento e a célula que o queima."
+        },
+        {
+          "numero": 124,
+          "slug": "flor-polinizacao-e-semente",
+          "titulo": "Flor, polinização e semente",
+          "descricao": "Da flor ao fruto, com a ajuda das abelhas e do vento."
+        },
+        {
+          "numero": 125,
+          "slug": "invertebrados",
+          "titulo": "Animais invertebrados",
+          "descricao": "Esponjas, minhocas, moluscos, insetos e estrelas-do-mar."
+        },
+        {
+          "numero": 126,
+          "slug": "vertebrados",
+          "titulo": "Animais vertebrados",
+          "descricao": "Peixes, anfíbios, répteis, aves e mamíferos lado a lado."
         }
       ]
     },
@@ -208,6 +250,24 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "ciclo-de-vida-das-estrelas",
           "titulo": "Ciclo de vida das estrelas",
           "descricao": "Da nebulosa ao buraco negro."
+        },
+        {
+          "numero": 127,
+          "slug": "mares",
+          "titulo": "Marés e a Lua",
+          "descricao": "Por que o mar sobe e desce duas vezes por dia."
+        },
+        {
+          "numero": 128,
+          "slug": "via-lactea-e-galaxias",
+          "titulo": "Via Láctea e galáxias",
+          "descricao": "Onde o Sistema Solar fica na nossa galáxia."
+        },
+        {
+          "numero": 129,
+          "slug": "satelites-e-foguetes",
+          "titulo": "Satélites e foguetes",
+          "descricao": "Como um foguete sobe e um satélite fica em órbita."
         }
       ]
     },
@@ -287,6 +347,18 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "pressao-e-empuxo",
           "titulo": "Pressão e empuxo",
           "descricao": "Objetos que boiam ou afundam e prensa hidráulica."
+        },
+        {
+          "numero": 130,
+          "slug": "espectro-eletromagnetico",
+          "titulo": "Espectro eletromagnético",
+          "descricao": "Rádio, micro-ondas, luz, raio X: as ondas que não vemos."
+        },
+        {
+          "numero": 131,
+          "slug": "energia-em-casa",
+          "titulo": "Energia elétrica em casa",
+          "descricao": "Do poste à tomada: consumo, conta de luz e segurança."
         }
       ]
     },
@@ -342,6 +414,18 @@ export const MATERIA: MateriaCatalogo = {
           "slug": "eletroquimica",
           "titulo": "Eletroquímica",
           "descricao": "Pilha de Daniell e eletrólise animadas."
+        },
+        {
+          "numero": 132,
+          "slug": "misturas-e-separacao",
+          "titulo": "Misturas e separação",
+          "descricao": "Filtrar, decantar, destilar: separando o que foi misturado."
+        },
+        {
+          "numero": 133,
+          "slug": "acidos-bases-e-ph",
+          "titulo": "Ácidos, bases e pH",
+          "descricao": "A escala de pH com coisas da cozinha e do banheiro."
         }
       ]
     }
