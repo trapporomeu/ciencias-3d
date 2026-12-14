@@ -16,6 +16,7 @@ import { celulaAnimal, celulaVegetal, type Celula } from './celula';
 import { criarPalco } from './palco';
 import { ONDE_TEXTO, PARTES, parte } from './partes';
 import { movimentoReduzido, mudar, temaEscuro } from './preferencias';
+import { dicaQueSome } from './dica';
 
 type Modo = 'animal' | 'vegetal' | 'as-duas';
 const telaPequena = (): boolean => matchMedia('(max-width: 820px)').matches;
@@ -252,3 +253,5 @@ palco.aoQuadro((dt, t) => {
 });
 
 mudarModo('animal', false);
+
+dicaQueSome(document.getElementById('palco')!);
