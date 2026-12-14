@@ -175,14 +175,6 @@ ferramenta('nomes').addEventListener('click', () => {
   nomes = !nomes;
   atualizar();
 });
-ferramenta('recomecar').addEventListener('click', () => {
-  palco.selecionar(null);
-  palco.isolar(null);
-  escondidas.clear();
-  corte = true;
-  celulas.forEach((c) => c.cortar(true));
-  mudarModo(modo);
-});
 
 // Lista de partes no celular: gaveta que sobe de baixo.
 const painel = document.querySelector<HTMLElement>('.partes')!;
