@@ -49,7 +49,6 @@ for (const c of celulas) {
 // ---------- Estado ----------
 let modo: Modo = 'animal';
 let corte = true;
-let nomes = true;
 const escondidas = new Set<string>();
 const existe = (id: string, m: Modo = modo): boolean => m === 'as-duas' || parte(id).onde === 'ambas' || parte(id).onde === m;
 
@@ -129,8 +128,6 @@ function mudarModo(m: Modo, suave = true): void {
   vegetal.grupo.visible = m !== 'animal';
   animal.grupo.position.x = m === 'as-duas' ? -2.75 : 0;
   vegetal.grupo.position.x = m === 'as-duas' ? 2.95 : 0;
-  // Lado a lado (ou numa tela pequena) ficam muitos botões: começa só com os pontos.
-  nomes = m !== 'as-duas' && !telaPequena();
   trocas.forEach((b) => b.setAttribute('aria-checked', String(b.dataset.modo === m)));
   const sel = palco.selecionada();
   if (sel && !existe(sel)) palco.selecionar(null);
@@ -171,10 +168,6 @@ ferramenta('corte').addEventListener('click', () => {
   celulas.forEach((c) => c.cortar(corte));
   atualizar();
 });
-ferramenta('nomes').addEventListener('click', () => {
-  nomes = !nomes;
-  atualizar();
-});
 
 // Lista de partes no celular: gaveta que sobe de baixo.
 const painel = document.querySelector<HTMLElement>('.partes')!;
@@ -187,8 +180,6 @@ document.querySelector('.partes-fechar')!.addEventListener('click', () => abrirL
 
 function atualizar(): void {
   ferramenta('corte').setAttribute('aria-pressed', String(corte));
-  ferramenta('nomes').setAttribute('aria-pressed', String(nomes));
-  palco.mostrarRotulos(nomes);
   for (const p of PARTES) {
     const l = linhas.get(p.id)!;
     const tem = existe(p.id);
